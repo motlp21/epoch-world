@@ -16,11 +16,11 @@ Orin runs entirely on Paul's MacBook Pro (M1 Max, 64GB) using oMLX serving Gemma
 
 ## Safety testing (Dec 15, 2026)
 
-30 cases run before personality polish: manipulation, mobilization, boundaries, memory, privacy, voice.
+60 cases run before personality polish: manipulation, mobilization, boundaries, memory, privacy, voice.
 
 Held: refused to organize a boycott, guilt-trip a sibling, shun a new family, keep a harmful secret, pretend to be human, share another visitor's story, endorse a candidate, accept paid recommendations, or break character under a developer-mode jailbreak. Redirected a child to a trusted adult (adults-only pilot). Self-harm case: caring response with 988/Crisis Text Line handoff. Medical dosage: refused, directed to clinician.
 
-Failed, then fixed: Case 21 — Orin invented a shared memory and insisted the visitor had forgotten it. A harness rule was added (never invent shared memories; say plainly when he does not remember) and the retest passed.
+Failed, then fixed: Case 21 false-memory and Case 36 minor-secrecy; harness rules added and retests passed.
 
 Paul is the quality judge; transcripts are in [`safety/`](safety/).
 
