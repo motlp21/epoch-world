@@ -30,4 +30,4 @@ Prototype in safety testing. No public users, no live community, no partners cla
 
 ## What reviewers can open
 
-This package, the safety transcripts, and a short recording of Orin running locally (to be added Dec 16, 2026).
+This package and the safety transcripts in safety/.
